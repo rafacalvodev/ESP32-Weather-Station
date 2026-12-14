@@ -6,7 +6,7 @@
 
 ### Overview
 
-A physical IoT weather station built with an **ESP32**, a **DHT11** temperature and humidity sensor, and a **0.98-inch I2C OLED display** (`SSD1306`, 128×64) mounted on an 800-point breadboard and programmed via the **Arduino IDE**.
+A physical IoT weather station built with an **ESP32**, a **DHT11** temperature and humidity sensor, and a **0.98-inch I2C OLED display** (`SSD1306`, 128×64) mounted on two 400-point breadboards put together and programmed via the **Arduino IDE**.
 
 Using a local Wi-Fi connection and non-blocking `millis()` scheduling, the system performs three concurrent tasks:
 
@@ -22,7 +22,7 @@ Using a local Wi-Fi connection and non-blocking `millis()` scheduling, the syste
 | :--- | :--- | :--- |
 | **DHT11 Sensor** | `GPIO 4` | Reads temperature and humidity (`DHT.h`) |
 | **OLED Display (0.98")** | `GPIO 21` (SDA), `GPIO 22` (SCL) | I2C address `0x3C` (`Adafruit_SSD1306`) |
-| **Power & Board** | 800-point Breadboard + USB | Wi-Fi STA mode, Serial at `115200` baud |
+| **Power & Board** | 2x400-point Breadboards + USB | Wi-Fi STA mode, Serial at `115200` baud |
 
 
 ---
@@ -31,7 +31,7 @@ Using a local Wi-Fi connection and non-blocking `millis()` scheduling, the syste
 
 ### Descripción General
 
-Estación meteorológica física IoT desarrollada con un microcontrolador **ESP32**, un sensor de temperatura y humedad **DHT11** y una **pantalla OLED I2C de 0.98 pulgadas** (`SSD1306`, 128×64), montada sobre una protoboard de 800 puntos y programada en **Arduino IDE**.
+Estación meteorológica física IoT desarrollada con un microcontrolador **ESP32**, un sensor de temperatura y humedad **DHT11** y una **pantalla OLED I2C de 0.98 pulgadas** (`SSD1306`, 128×64), montada sobre dos protobards de 400 puntos pegadas y programada en **Arduino IDE**.
 
 Mediante conexión WiFi local y temporización no bloqueante con `millis()`, el sistema ejecuta tres tareas simultáneas:
 
@@ -47,4 +47,4 @@ Mediante conexión WiFi local y temporización no bloqueante con `millis()`, el 
 | :--- | :--- | :--- |
 | **Sensor DHT11** | `GPIO 4` | Lectura de temperatura y humedad (`DHT.h`) |
 | **Pantalla OLED (0.98")** | `GPIO 21` (SDA), `GPIO 22` (SCL) | Dirección I2C `0x3C` (`Adafruit_SSD1306`) |
-| **Alimentación y Montaje** | Protoboard 800 puntos + USB | Modo WiFi STA, Monitor Serial a `115200` baudios |
+| **Alimentación y Montaje** | 2 Protoboards 400 puntos + USB | Modo WiFi STA, Monitor Serial a `115200` baudios |
